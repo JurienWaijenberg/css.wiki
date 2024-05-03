@@ -12,3 +12,6 @@
 ### Feedback gesprek
 
 ## Week 4
+
+& nesting selector
+
